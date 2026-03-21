@@ -1,0 +1,14 @@
+{
+    "uuid": "window-trail@nick-redwill",
+    "shell-version": [
+        "49",
+        "50"
+    ],
+    "description": "A GNOME Shell extension that adds a trail behind windows.",
+    "name": "Window Trail",
+    "settings-schema": "org.gnome.shell.extensions.window-trail",
+    "session-modes": [
+        "user"
+    ],
+    "url": "https://github.com/nick-redwill/WindowTrail"
+}

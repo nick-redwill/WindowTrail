@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.window-trail" path="/org/gnome/shell/extensions/window-trail/">
+    <key name="mode" type="i">
+      <range min="0" max="1" />
+      <default>0</default>
+      <summary>Trail mode (0 = snapshot, 1 = clone)</summary>
+    </key>
+    <key name="interval-ms" type="i">
+      <default>10</default>
+      <range min="1" max="1000"/>
+      <summary>Render interval (ms)</summary>
+    </key>
+    <key name="fade-duration" type="i">
+      <default>500</default>
+      <range min="0" max="60000"/>
+      <summary>Fade-out duration (ms)</summary>
+    </key>
+    <key name="fade-delay" type="i">
+      <default>0</default>
+      <range min="0" max="60000"/>
+      <summary>Delay before fade starts (ms)</summary>
+    </key>
+    <key name="copy-limit" type="i">
+      <default>0</default>
+      <range min="0" max="10000"/>
+      <summary>Max simultaneous trail ghosts per window (0 = unlimited)</summary>
+    </key>
+    <key name="rainbow-mode" type="b">
+      <default>true</default>
+      <summary>Rainbow mode</summary>
+    </key>
+    <key name="red-min" type="i">
+      <default>0</default>
+      <range min="0" max="255"/>
+      <summary>Red channel minimum</summary>
+    </key>
+    <key name="red-max" type="i">
+      <default>255</default>
+      <range min="0" max="255"/>
+      <summary>Red channel maximum</summary>
+    </key>
+    <key name="green-min" type="i">
+      <default>0</default>
+      <range min="0" max="255"/>
+      <summary>Green channel minimum</summary>
+    </key>
+    <key name="green-max" type="i">
+      <default>255</default>
+      <range min="0" max="255"/>
+      <summary>Green channel maximum</summary>
+    </key>
+    <key name="blue-min" type="i">
+      <default>0</default>
+      <range min="0" max="255"/>
+      <summary>Blue channel minimum</summary>
+    </key>
+    <key name="blue-max" type="i">
+      <default>255</default>
+      <range min="0" max="255"/>
+      <summary>Blue channel maximum</summary>
+    </key>
+  </schema>
+</schemalist>
