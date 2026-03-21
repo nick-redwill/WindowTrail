@@ -17,12 +17,12 @@ for those who miss the good ol' days of a laggy Windows XP (or older) experience
 
 ## Features
 
-- Two trail modes:
+- 🌠 Two trail modes:
     - **Static** — creates a static copy of the window (like a snapshot)
     - **Dynamic** — mirrors the live window via `Clutter.Clone`, more fluid but may show artifacts
-- **Rainbow mode** — tints each ghost with a randomized color, with per-channel range control
-- Fully configurable — render interval, fade duration, fade delay, and per-window clone limit
-- Only triggers on user-initiated drags, ignoring programmatic window movement and resizing
+- 🌈 **Rainbow mode** — tints each ghost with a randomized color, with per-channel range control
+- ⚙️ Fully configurable — render interval, fade duration, fade delay, and per-window clone limit
+- 🖱️ Only triggers on user-initiated drags, ignoring programmatic window movement and resizing
 
 ## Installation
 
